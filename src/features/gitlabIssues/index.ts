@@ -1,0 +1,1 @@
+export { GitLabIssuesFeature } from "./GitLabIssuesFeature";
